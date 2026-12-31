@@ -20,9 +20,10 @@
 I'm a fullstack developer and technical leader who builds end-to-end systems: from database design and APIs to React frontends, cloud infrastructure, and AI features. In 13+ years I've worked on **50+ projects** for clients in the **US, Korea, and Japan**, and I care most about clean architecture, performance, and systems that stay maintainable as they grow.
 
 - 🥍 As freelance developer, helped take **[LaxLnk](https://laxlnk.com)** from MVP to a stable, revenue-generating app with **4,000+ real users**: I own the Django API and web
-- 🧭 **Tech Lead / PM** for **30+ delivered projects**, with teams of 3–12 developers
+- 🧭 **Tech Lead / PM** for **20+ delivered projects** at Viet IT Project, with teams of 3–12 developers
+- 🚗 Backend developer and team leader for **[ViSafe](https://visafe.com.vn/)**, a driver-booking app similar to Grab, with **2,000+ drivers** and **20,000 users**
 - 🌱 Helped grow an engineering team from **10 to 30 people**, from web into mobile
-- 🧰 Delivered **20+ client websites** and **4 React Native apps** at HueSoft
+- 🧰 Delivered **15+ client projects** and **4 React Native apps** at HueSoft
 - 🚀 Backend for **Mindset**, an app that raised **$8M** and reached **700K+ users**
 - 🤖 AI engineering: LLM & RAG features, document-to-article generation, ML entity matching with PySpark blocking for big data
 - ⚡ Cut API response times by **80%** for Wager Consultants after taking over their existing codebase (Python API, WordPress)
@@ -99,8 +100,8 @@ I'm a fullstack developer and technical leader who builds end-to-end systems: fr
 | Jan 2026 – now | **Senior System Engineer**: automation systems, LLM integration into company services | **MM Espoir Corporation** |
 | now | **Freelance Full-Stack Developer**: Django API & web, feature consulting with the client; MVP → production, 4,000+ users, paying clubs | **[LaxLnk](https://laxlnk.com)** |
 | Jun 2024 – Oct 2025 | **Back End Developer / AI Engineer** (remote, US): 80% faster APIs for Wager Consultants, AI article generation from documents, ML entity matching, PySpark blocking for big data, HA deployment on AWS | **PatternX** |
-| Aug 2019 – May 2024 | **Technical Leader / Senior Full-Stack Developer**: 30+ projects for Korean & US clients, Laravel / Node.js / Django, AWS, CI/CD | **Viet Information Technology Project** |
-| Jul 2016 – Jun 2019 | **Full-Stack Developer / Team Lead**: 20+ client websites (Laravel, WordPress, React), 4 React Native apps | **HueSoft** |
+| Aug 2019 – May 2024 | **Technical Leader / Senior Full-Stack Developer**: 20+ projects for Korean & US clients, Laravel / Node.js / Django, AWS, CI/CD | **Viet Information Technology Project** |
+| Jul 2016 – Jun 2019 | **Full-Stack Developer / Team Lead**: 15+ client projects (PHP, Laravel, WordPress, React), 4 React Native apps | **HueSoft** |
 | Oct 2012 – Jun 2016 | **Web Full-Stack Developer**: websites, e-commerce, web apps (Yii2, OpenCart) | **ViviCorp**, Đà Nẵng |
 
 🎓 Bachelor's degree in Informatics, University of Sciences, Hue University (2007–2011) · Machine Learning with Python course (2024)
@@ -115,6 +116,8 @@ I'm a fullstack developer and technical leader who builds end-to-end systems: fr
 | Dtro | Full-stack: ML-powered entity-matching web app | Django, Next.js, Neo4j |
 | FPD site | Back end: website and dashboard for producepilot.com with LLM + RAG | Django, PostgreSQL |
 | [Mindset](https://www.getmindset.com/) | Back end: audio & video app for mental wellbeing that raised $8M, 700K+ users | Django, Laravel, MySQL |
+| [ViSafe](https://visafe.com.vn/) | Backend developer & team leader: driver-booking app similar to Grab, 2,000+ drivers, 20,000 users | Backend, MySQL |
+| [BeetaskChain](https://beetaskchain.com/) | Backend developer & project manager: app for booking home services | Backend |
 
 ### Open source
 

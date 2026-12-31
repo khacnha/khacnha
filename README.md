@@ -107,8 +107,8 @@ I'm a fullstack developer and technical leader who builds end-to-end systems: fr
 | Coax | Full-stack: online math-teaching site with deep-learning formula recognition | Python, Node.js, MySQL |
 | Dtro | Full-stack: ML-powered entity-matching web app | Django, Next.js, Neo4j |
 | FPD site | Back end: website and dashboard for producepilot.com with LLM + RAG | Django, PostgreSQL |
-| [Mindset](https://www.getmindset.com/) | Back end: audio & video app for mental wellbeing that raised $8M, 700K+ users | Django, Laravel, MySQL |
-| [ViSafe](https://visafe.com.vn/) | Backend developer & team leader: driver-booking app similar to Grab, 2,000+ drivers, 20,000 users | Backend, MySQL |
+| [Mindset](https://www.getmindset.com/) | Back end: audio & video app for mental wellbeing that raised $8M, 700K+ users | Laravel, Node.js, Django, MySQL, RevenueCat |
+| [ViSafe](https://visafe.com.vn/) | Backend developer & team leader: driver-booking app similar to Grab, 2,000+ drivers, 20,000 users | Laravel, Node.js, MySQL, Flutter app |
 | [BeetaskChain](https://beetaskchain.com/) | Backend developer & project manager: app for booking home services | Backend |
 
 ### Open source

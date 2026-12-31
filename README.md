@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/khacnha/"><img src="https://img.shields.io/badge/LinkedIn-khacnha-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@WinNguyenTechMe"><img src="https://img.shields.io/badge/YouTube-Win%20Nguyen%20TechMe-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://techme.wimi.dev"><img src="https://img.shields.io/badge/Website-techme.wimi.dev-111111?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://wimi.dev"><img src="https://img.shields.io/badge/Website-wimi.dev-111111?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="mailto:winnguyen.techdev@gmail.com"><img src="https://img.shields.io/badge/Email-winnguyen.techdev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -29,14 +29,6 @@ I'm a fullstack developer and technical leader who builds end-to-end systems: fr
 - ⚡ Cut API response times by **80%** for Wager Consultants after taking over their existing codebase (Python API, WordPress)
 - ⚙️ At **MM Espoir**: building automation systems and integrating LLM models into company services
 - 🏆 Employee of the Year 2017 & 2018 (HueSoft) · Best Leader of the Year 2021 & 2022 (Viet IT Project)
-
-### What I'm working on
-
-- 🥍 **[LaxLnk](https://laxlnk.com)**: *"Your link to lacrosse."* An iOS & Android app for players, parents, coaches, and clubs: social profiles, verified rosters, team messaging, scheduling, clinics, and payments. I build the **Django API** and web, and work directly with the client on product and feature decisions. Stack: Django · Flutter · Framer. Now scaling club management with **LaxLnk+**
-- ⚙️ **MM Espoir**: automation systems and LLM integrations for internal services
-- 🛠️ **[TechMe](https://techme.wimi.dev)**: async, text-only tech support
-- 🎬 **[YouTube](https://www.youtube.com/@WinNguyenTechMe)**: plain-language tutorials on websites, hosting, and AI tools like Claude Code
-- 🧪 **[FastAPI-Fullstack-DaisyUI](https://github.com/khacnha/FastAPI-Fullstack-DaisyUI)**: a production-ready FastAPI + HTMX + Tailwind v4 + DaisyUI v5 starter
 
 ### Tech stack
 
